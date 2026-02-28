@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Saiyan Party! | Invitación Especial</title>
+    
+    <meta property="og:title" content="¡Estás invitado a la Saiyan Party de [Nombre del Niño]!">
+    <meta property="og:description" content="¡Eleva tu ki y acompáñanos en esta gran aventura! Detalles aquí.">
+    <meta property="og:image" content="assets/img/og-dbz.jpg">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="music-control">
+        <button id="audio-toggle" aria-label="Controlar Música">🎵</button>
+        <audio id="bg-music" loop>
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <main class="main-saiyan">
+
+        <header class="hero-dbz">
+            <div class="hero-content">
+                <h1 class="title-main">¡NUEVO NIVEL <br> DE PODER!</h1>
+                <p class="celebration-text">Acompáñanos a celebrar los 12 años de</p>
+                <h2 class="kid-name">JOSE ANGEL</h2>
+                <div class="dragon-ball-date">
+                   
+                    <span class="date-display">15 . 01 . 2025</span>
+                </div>
+            </div>
+            <div class="clouds-bg"></div>
+        </header>
+
+        <section class="details-section">
+            <div class="card-details" data-aos="fade-up">
+                <h3>¡Eleva tu KI!</h3>
+                <p class="intro-p">El Gran Torneo de las Artes Marciales (cumpleaños) comenzará pronto. ¡No faltes a esta batalla épica!</p>
+                
+                <div id="countdown" class="dbz-countdown">
+                    </div>
+            </div>
+        </section>
+
+        <section class="location-section">
+            <div class="section-image-wrapper">
+                <img src="https://m.media-amazon.com/images/S/pv-target-images/c9295bf92a8c87f865116be60daa6a31509823c8c11da3fcbc5a6dc589ff9da2.jpg" alt="Lugar de Batalla" class="section-image">
+            </div>
+            <div class="map-card" data-aos="zoom-in">
+                <span class="icon-map">📍</span>
+                <h3>Lugar de la Batalla</h3>
+                <p>Salón jardín LOS 3 HERMANOS<br>C. 119 Pte. 303, Zona Sin Asignación de Nombre de Col 69, Guadalupe Hidalgo, 72490 Heroica Puebla de Zaragoza, Pue.</p>
+                <a href="https://maps.app.goo.gl/CRfusPZHi5jgcbv89" target="_blank" rel="noopener" class="btn-saiyan btn-map">
+                    Ver en Radar 
+                </a>
+            </div>
+        </section>
+
+        <section class="action-section">
+            <div class="section-image-wrapper">
+                <img src="https://sm.ign.com/t/ign_es/guide/h/how-to-wat/how-to-watch-dragon-ball-in-order-series-sagas-and-movies_4wtm.1280.jpg" alt="Personajes DBZ" class="section-image">
+            </div>
+            <div class="dress-code-card" data-aos="flip-left">
+                <h3>Atuendo de Guerrero</h3>
+                <p>Disfraz de tu personaje favorito ó ropa cómoda para la batalla.</p>
+            </div>
+        </section>
+
+        <section class="rsvp-section">
+            <div class="section-image-wrapper">
+                <img src="https://oem.com.mx/elsoldemexico/img/16449130/1556215122/BASE_LANDSCAPE/480/image.webp" alt="Celebración DBZ" class="section-image">
+            </div>
+            <div class="rsvp-card" data-aos="flip-right">
+                <h3>Confirmar Asistencia</h3>
+                <p>Necesitamos saber si contamos con tu poder antes del 10 de enero.</p>
+                <a href="https://wa.me/TU_NUMERO_WHATSAPP?text=¡Hola!%20Confirmo%20con%20gusto%20la%20asistencia%20de%20[Nombre del Niño]%20a%20la%20Saiyan%20Party.%20¡Kaioken!" target="_blank" rel="noopener" class="btn-saiyan btn-whatsapp">
+                    ¡SÍ, VOY A LA BATALLA!
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="main.js"></script>
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true });
+    </script>
+</body>
+</html>
